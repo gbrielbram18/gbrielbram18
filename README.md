@@ -1,86 +1,109 @@
 <div align="center">
 
-<h1>Gabriel Brambila</h1>
-<h3>Assistente de T.I. · Automação, APIs e Redes</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:38d39f&height=200&section=header&text=Gabriel%20Brambila&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Assistente%20de%20T.I.&descAlignY=56&descSize=18" width="100%" alt="Gabriel Brambila - Assistente de T.I."/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38D39F&center=true&vCenter=true&width=640&lines=Automa%C3%A7%C3%A3o+de+atendimento+%28Blip+%26+Flow%29;JavaScript+%7C+Node.js+%7C+Integra%C3%A7%C3%A3o+de+APIs;Redes+%7C+Telecom+%7C+Fibra+%C3%B3ptica;Cursando+An%C3%A1lise+e+Desenvolvimento+de+Sistemas" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38D39F&center=true&vCenter=true&width=620&lines=Assistente+de+T.I.;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;JavaScript+%7C+Redes+%7C+Infraestrutura;Sempre+aprendendo+e+evoluindo" alt="Typing SVG" /></a>
 
 <br/>
 
-![Localização](https://img.shields.io/badge/Brasil-0d1117?style=for-the-badge&logo=googlemaps&logoColor=38d39f)
-![Status](https://img.shields.io/badge/Aberto_a_oportunidades_de_estágio-38d39f?style=for-the-badge&labelColor=0d1117)
+![FAM](https://img.shields.io/badge/ADS-Centro_Universit%C3%A1rio_FAM-0d1117?style=flat-square&labelColor=0d1117&color=58a6ff)
+![Cargo](https://img.shields.io/badge/Assistente_de_T.I.-0d1117?style=flat-square&labelColor=0d1117&color=38d39f)
+[![GitHub](https://img.shields.io/badge/GitHub-gbrielbram18-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gbrielbram18)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre
+## 👨‍💻 Sobre mim
 
-Assistente de T.I. na **N-MultiFibra** (provedor de internet), onde atuo com **automação de atendimento no Blip e no Flow**, integração de APIs e suporte em redes. Estudante de **Análise e Desenvolvimento de Sistemas na FAM**, em transição para a área de desenvolvimento de software.
-
-- 🤖 Construção e manutenção de fluxos de atendimento automatizado
-- 🔌 Integração de sistemas via APIs
-- 🌐 Base sólida em redes (TCP/IP) e telecom
-- 📚 Estudando: Huawei HCIA Datacom, Node.js, TypeScript e APIs
-
-## 🔄 Como funciona uma automação de atendimento
-
-```mermaid
-flowchart LR
-    A([👤 Cliente<br/>WhatsApp]) --> B[🤖 Fluxo<br/>Blip · Flow]
-    B --> C{{🔌 API}}
-    C --> D[(🗄️ Sistemas)]
-    D --> B
-    B --> A
-    style B fill:#38d39f,stroke:#38d39f,color:#0d1117
+```javascript
+const gabriel = {
+  nome: "Gabriel Brambila",
+  cargo: "Assistente de T.I.",
+  formacao: "Análise e Desenvolvimento de Sistemas · Centro Universitário FAM",
+  foco: ["Desenvolvimento", "Redes e Infraestrutura", "APIs e integrações"],
+  conhecimentos: ["JavaScript", "TCP/IP", "Switches", "OLTs", "Redes ópticas"],
+  estudando: ["Huawei HCIA Datacom", "Switching e Routing", "APIs"],
+  missao: "Unir desenvolvimento e infraestrutura para construir soluções melhores."
+};
 ```
 
-## 🛠️ Tecnologias
-
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" title="JavaScript"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" title="Node.js"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" title="TypeScript"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" title="React"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" title="HTML5"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" title="CSS3"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" title="C#"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="48" height="48" alt="PHP" title="PHP"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" title="MySQL"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" title="Git"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" alt="GitHub" title="GitHub"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" title="Linux"/>
-
-<br/><br/>
-
-![Blip](https://img.shields.io/badge/Blip-0d1117?style=for-the-badge&labelColor=0d1117&color=38d39f)
-![Flow](https://img.shields.io/badge/Flow-0d1117?style=for-the-badge&labelColor=0d1117&color=58a6ff)
-![APIs REST](https://img.shields.io/badge/APIs_REST-0d1117?style=for-the-badge&labelColor=0d1117&color=38d39f)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1117?style=for-the-badge&labelColor=0d1117&color=58a6ff)
+**Sempre buscando aprender novas tecnologias e evoluir profissionalmente.**
 
 </div>
 
-## 🚀 Projetos em destaque
+---
 
-| Projeto | Descrição | Links |
-|---|---|---|
-| **Painel-de-AtendimentoV2** | Painel de atendimento | [Repositório](https://github.com/gbrielbram18/Painel-de-AtendimentoV2) · [Demo](https://gbrielbram18.github.io/Painel-de-AtendimentoV2/) |
-| **TanoshiiiDevs** | Projeto web publicado no GitHub Pages | [Repositório](https://github.com/gbrielbram18/TanoshiiiDevs) · [Demo](https://gbrielbram18.github.io/TanoshiiiDevs/) |
-
-## 📈 Estatísticas
+## ⚡ Stack Tecnológico
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gbrielbram18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38d39f&icon_color=58a6ff" alt="Estatísticas GitHub"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gbrielbram18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38d39f" alt="Linguagens mais usadas"/>
+### 💻 Desenvolvimento
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### 🌐 Redes & Infraestrutura
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1117?style=for-the-badge&labelColor=0d1117&color=38d39f)
+![Switching](https://img.shields.io/badge/Switching-0d1117?style=for-the-badge&labelColor=0d1117&color=58a6ff)
+![Fibra óptica](https://img.shields.io/badge/Fibra_%C3%B3ptica-0d1117?style=for-the-badge&labelColor=0d1117&color=38d39f)
+![Huawei](https://img.shields.io/badge/Equipamentos_Huawei-CF0A2C?style=for-the-badge&logo=huawei&logoColor=white)
 
 </div>
 
-## 🤝 Vamos conversar
+---
 
-Aberto a networking e oportunidades na área de desenvolvimento e automação.
+## 🚀 Projetos
+
+### 🎌 TanoshiiiDevs
+**Tecnologias:** `HTML` `CSS`
+- Site desenvolvido para uma comunidade de desenvolvedores
+- Foco no compartilhamento de conteúdos
+- [Repositório](https://github.com/gbrielbram18/TanoshiiiDevs) · [Demo](https://gbrielbram18.github.io/TanoshiiiDevs/)
+
+### 🖥️ Painel de Atendimento V2
+- Painel voltado ao atendimento
+- [Repositório](https://github.com/gbrielbram18/Painel-de-AtendimentoV2)
+
+---
+
+## 📚 Atualmente estudando
+
+- 🎓 **Huawei HCIA Datacom**
+- 🔀 **Switching e Routing**
+- 🌐 **Redes corporativas e infraestrutura**
+- 💻 **JavaScript e desenvolvimento de aplicações**
+- 🔌 **APIs e integrações**
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
+
+<img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=gbrielbram18&show_icons=true&hide_border=true&title_color=38D39F&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="Estatísticas GitHub"/>
+<img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gbrielbram18&layout=compact&hide_border=true&title_color=38D39F&text_color=C9D1D9&bg_color=0D1117" alt="Linguagens mais usadas"/>
+
+</div>
+
+---
+
+## 🎯 Objetivos
+
+Construir uma carreira sólida em Tecnologia da Informação, unindo **desenvolvimento** e **infraestrutura**, evoluindo continuamente com novos desafios e aprendizados.
+
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:38d39f&height=100&section=footer" width="100%" alt=""/>
+
 </div>
